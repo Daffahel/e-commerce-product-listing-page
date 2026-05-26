@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SEPATU STORE — Sneakers</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav>
+    <span class="nav-logo">SEPA<span>T</span>U</span>
+    <span class="nav-count" id="nav-count">Loading...</span>
+  </nav>
+
+  <div class="hero">
+    <h1>NEW<br><em>DROPS</em></h1>
+    <p>SEASON 2026 — CURATED FOOTWEAR</p>
+  </div>
+
+  <div class="controls">
+    <div class="search-wrap">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+        <circle cx="11" cy="11" r="8"/>
+        <path d="m21 21-4.35-4.35"/>
+      </svg>
+      <input type="search" id="search" placeholder="Search name, brand, or style…" />
+    </div>
+    <div class="filters" id="filter-btns">
+      <button class="filter-btn active" data-cat="all">All</button>
+      <button class="filter-btn" data-cat="running">Running</button>
+      <button class="filter-btn" data-cat="lifestyle">Lifestyle</button>
+      <button class="filter-btn" data-cat="basketball">Basketball</button>
+      <button class="filter-btn" data-cat="skate">Skate</button>
+    </div>
+    <select id="sort">
+      <option value="default">Sort: Featured</option>
+      <option value="price-asc">Price: Low → High</option>
+      <option value="price-desc">Price: High → Low</option>
+      <option value="name-asc">Name: A → Z</option>
+    </select>
+  </div>
+
+  <div class="results-bar" id="results-bar"></div>
+
+  <div class="grid" id="grid"></div>
+
+  <div class="empty" id="empty">
+    <div class="empty-icon">🔍</div>
+    <h3>No products found</h3>
+    <p>Try a different search or filter</p>
+  </div>
+
+  <footer>
+    © 2026 SEPATU STORE &nbsp;·&nbsp; Built with HTML, CSS & JavaScript &nbsp;·&nbsp;
+    <a href="https://github.com/Daffahel">GitHub</a>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
